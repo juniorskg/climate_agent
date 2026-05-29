@@ -107,9 +107,9 @@ df["date"] = pd.to_datetime(df["date"])
 # Save CSV
 # =========================
 
-os.makedirs("data/raw", exist_ok=True)
+os.makedirs("../data/raw", exist_ok=True)
 
-output_path = "data/raw/climate_data.csv"
+output_path = "../data/raw/climate_data.csv"
 
 df.to_csv(output_path, index=False)
 
